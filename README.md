@@ -11,7 +11,7 @@ It’s designed as a learning-oriented, open-source project for students and dev
 - Automated ETL process (Extract → Transform → Load)  
 - Data validation, logging, and error handling  
 - Database integration (SQLite or PostgreSQL)  
-- Dashboard for monitoring (Streamlit or Flask)  
+- Dashboard for monitoring (Streamlit)  
 - Modular code with orchestration via **Prefect** or **Airflow**  
 
 ---
@@ -73,7 +73,7 @@ data-pipeline-simulator/
 
 ### 1️⃣ Clone the Repository
 ```bash
-git clone https://github.com/<your-username>/data-pipeline-simulator.git
+git clone https://github.com/23f2005532/Data-Pipeline-Simulator.git
 cd data-pipeline-simulator
 ```
 
